@@ -1,0 +1,96 @@
+WEBD1000 PRACTICAL 4 - ORGANIZED PROJECT
+
+PROJECT STRUCTURE
+
+WEBD1000_Practical_4_Organized/
+│
+├── index.html
+├── CHANGES.txt
+│
+├── styles/
+│   └── style.css
+│
+├── images/
+│
+├── icons/
+│
+└── dark-mode/
+    └── index.html
+
+
+CHANGES MADE
+
+1. ADDED AN IMAGES FOLDER
+   Use the images folder for photos and other website images.
+
+   Example:
+   images/profile.jpg
+
+2. ADDED AN ICONS FOLDER
+   Use the icons folder for favicons, logos, menu icons or other small graphics.
+
+   Example:
+   icons/favicon.png
+
+3. ADDED A STYLES FOLDER
+   style.css is now inside:
+
+   styles/style.css
+
+   The main page therefore links to it with:
+
+   <link rel="stylesheet" href="styles/style.css">
+
+4. ADDED A DARK-MODE FOLDER
+   A copy of the main index page is included here:
+
+   dark-mode/index.html
+
+   Because that page is one folder deeper, its stylesheet path is:
+
+   <link rel="stylesheet" href="../styles/style.css">
+
+   It is ready to be modified later when dark-mode styling is taught.
+
+5. FOOTER KEPT
+   The footer remains at the bottom of both index pages.
+
+6. SECTIONS KEPT INSIDE BOXES
+   Every section has:
+   - white background
+   - padding
+   - rounded corners
+   - spacing
+   - subtle shadow
+
+7. SECTIONS KEPT CENTRED
+   The main content uses:
+
+   width: 90%;
+   max-width: 900px;
+   margin: 40px auto;
+
+8. SECTION TEXT IS CENTRED
+   Each section uses:
+
+   text-align: center;
+
+9. RESPONSIVE IMAGE RULE KEPT
+
+   
+
+10. PHONE AND TABLET MEDIA QUERIES KEPT BLANK
+
+   
+
+11. PREVIOUS PRACTICAL FEATURES KEPT
+    - 60-30-10 colours
+    - desktopMenu
+    - empty mobileMenu
+    - anchor links
+    - unique section IDs
+    - CTA
+    - footer
+
+12. SUBMISSION
+    Submit the COMPLETE folder as one ZIP file.

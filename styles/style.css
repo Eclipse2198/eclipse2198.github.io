@@ -1,0 +1,387 @@
+/* =========================================
+   WEBD1000
+   Main stylesheet
+   ========================================= */
+
+
+/* Main Page - 60% colour */
+body {
+    margin: 0;
+    background-color: #0F172A;
+    font-family: Monaco, Menlo, Consolas, "Courier New", monospace;
+    color: #222222;
+
+}
+
+
+/* Desktop Navigation - 30% colour */
+#desktopMenu {
+    background-color: #2563EB;
+    padding: 15px;
+    text-align: center;
+    font-family: monaco, menlo, consolas, "courier new", monospace;
+}
+
+#mobileMenu {
+    background-color: #2563EB;
+    padding: 15px;
+    text-align: center;
+    font-family: monaco, menlo, consolas, "courier new", monospace;
+}
+
+/* Desktop Navigation Links */
+#desktopMenu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    text-shadow: 1px 1px 2px black;
+}
+
+
+#home {
+    background-image: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)),
+        url("../images/hfx.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    min-height: 60vh;
+}
+
+#about {
+    background-color: #EFF6FF;
+    img {
+        display: block;
+        margin-inline: auto;
+        max-width: 100%;
+    }
+    p {
+        text-align: left;
+    }
+}
+
+#skills {
+    background-color: #EFF6FF;
+}
+
+#project {
+    background-color: #EFF6FF;
+}
+
+#education {
+    background-color: #EFF6FF;
+}
+#contact {
+    background-color: #EFF6FF;
+}
+
+
+
+/* Keep each section inside a centred box */
+section {
+    background-color: white;
+    padding: 40px;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+
+/* 10% colour - CTA */
+.cta {
+    display: inline-block;
+    background-color: #f28c28;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    align-self: center;
+    max-width: 250px;
+}
+
+
+.skills-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto auto;
+ 
+}
+ 
+.skill-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+.about-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+ 
+}
+
+.project-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+ 
+}
+ 
+.project-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+.education-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+
+.education-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+ 
+}
+
+.experience-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+
+.experience-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto auto;
+ 
+}
+
+.volunteer-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+
+.volunteer-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto auto;
+ 
+}
+ 
+.contact-card:hover{
+ 
+ box-shadow: 0 8px 20px gray;
+ 
+ 
+}
+
+
+.contact-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+ 
+}
+
+
+/* Footer */
+footer {
+    background-color: #2563EB;
+    color: white;
+    text-align: center;
+    padding: 5px;
+
+}
+
+.secret {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.secret:hover {
+    opacity: 1;
+    animation-name: star_fly;
+    animation-duration: 5s;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@keyframes star_fly {
+    0% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(200px, 0);        
+    }
+    50% {
+        transform: translate(-200px, 0);
+    }
+    75% {
+        transform: translate(0, -350px)
+    }
+    100% {
+        transform: translate(0, 0)
+    }
+
+
+}
+
+/* Phone media query - leave blank for now */
+@media (max-width:600px){
+
+.about-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+
+}
+    
+.skills-grid {
+ 
+   display: grid;
+   grid-template-columns: auto auto;
+
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: auto;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: auto;   
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.volunteer-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+}
+
+/* Tablet media query - leave blank for now */
+@media (min-width: 600px) {
+    
+    #mobileMenu{
+        display: none;
+    }
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media  (max-width: 600px) {
+
+}
+ 
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media (min-width: 600px) {
+
+}
+
+/* Hide element if the viewport width is 600px or less */
+@media screen and (max-width: 600px) {
+  #div1 {
+    display: none;
+  }
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media (max-width: 600px) {
+
+#desktopMenu{
+        display: none;
+    }
+}
+
+/* Skills Table */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+/* Table Header */
+th {
+    background-color: #24445c;
+    color: white;
+    padding: 15px;
+}
+
+/* Table Cells */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Alternate Row Colours */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hover Effect */
+tr:hover {
+    background-color: #e3edf5;
+}
+
+/* Skill Images */
+td img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+
+ /*cellspacing="10" cellpadding="5" width="80%" height="200" align="center" bgcolor="#f2f2f2"
